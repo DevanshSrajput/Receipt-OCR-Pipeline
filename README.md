@@ -149,6 +149,10 @@ The aggregate `results/summary.json` includes:
 - Partial receipts: emit whatever can be extracted.
 - Multi-currency: supports common symbols and ISO codes such as USD, INR, EUR, and GBP.
 
+## Results
+
+Full pipeline results on the 371-receipt dataset are documented in [Results.MD](Results.MD) — covering success rate, financial extraction, OCR confidence, missing fields, currency distribution, item extraction, and top stores.
+
 ## Tests
 
 ```powershell
